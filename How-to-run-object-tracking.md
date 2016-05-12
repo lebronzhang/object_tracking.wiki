@@ -16,7 +16,7 @@
 ### 4.Compile and build
 * $ sudo make 
 
-### 5.Run the librealsense_tracking
+### 5.Run the object tracking
 1. Put the object within the range of the camera.
 2. $ ./librealsense_tracking \<device_id\> -D 
    
