@@ -8,7 +8,7 @@ https://github.com/PointCloudLibrary/pcl/blob/master/apps/src/openni_tracking.cp
 
    You can check the link below for the guide of how to run object tracking with RealSense device and PCL:
 
-https://github.com/lebronzhang/object_tracking/wiki/How-to-run-object-tracking
+[[how to run object tracking]]
 
 ![Initial state](https://github.com/lebronzhang/object_tracking/blob/master/image/initial%20state.png)
 **Fig. 1 Initial state**
