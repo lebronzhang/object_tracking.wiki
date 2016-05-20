@@ -1,4 +1,14 @@
+### Latest News
+* Two new features have been enabled, including:
+
+       1. Save model pcd file during the object tracking when user presses the key 's' or 'S'.
+
+       2. Track segmented model by reading the locak pcd file.
+
+* If you are interested, please take a look at [[New features]]
+
 ### Introduction
+
    * This is a more flexible and useful tracking code which starts tracking without preparing to make segmented model beforehand. I got this code refer to 
 
    https://github.com/PointCloudLibrary/pcl/blob/master/apps/src/openni_tracking.cpp
