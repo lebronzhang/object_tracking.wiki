@@ -5,7 +5,7 @@
 
        2. Track segmented model by reading the locak pcd file.
 
-* If you are interested, please take a look at [[New features]]
+* If you want more details, please take a look at [[New features]]
 
 ### Introduction
 
