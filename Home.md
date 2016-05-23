@@ -3,7 +3,7 @@
 
        1. Save model pcd file during the object tracking when user presses the key 's' or 'S'.
 
-       2. Track segmented model by reading the locak pcd file.
+       2. Track segmented model by reading the local pcd file.
 
 * If you want more details, please take a look at [[New features]]
 
