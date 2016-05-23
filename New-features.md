@@ -12,4 +12,4 @@ if you are not familiar with usage of librealsense_tracking, you could use "-h" 
 
 #### Note
 
-These two features functions well, but the program cannot recognize the position of the fixed segmented object unless you put the target object in the scene to the tracking area.
+These two features functions well, but the program cannot recognize the position of the fixed segmented object at the beginning unless you put the target object in the scene to the tracking area, it will begin to track.
