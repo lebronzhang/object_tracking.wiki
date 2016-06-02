@@ -4,7 +4,7 @@
 
 ### Track fixed segmented model
 
-   You can track the already segmented model now by adding parameter "-M model_filename.pcd" in the command line, for example:
+   You can track the already segmented model now by adding parameter "--model model_filename.pcd" in the command line, for example:
 
  $ ./librealsense_tracking 1271000184 --model model.pcd 
 
