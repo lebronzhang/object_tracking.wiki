@@ -6,7 +6,7 @@
 
    You can track the already segmented model now by adding parameter "-M model_filename.pcd" in the command line, for example:
 
- $ ./librealsense_tracking 1271000184 -D -M model.pcd 
+ $ ./librealsense_tracking 1271000184 -D --model model.pcd 
 
 if you are not familiar with usage of librealsense_tracking, you could use "-h" for help.
 
