@@ -1,11 +1,16 @@
 ### Latest News
-* Two new features have been enabled, including:
+
+* 2016-06-02
+
+   Recognition has been enabled, If you want more details, please take a look at [[New features]]
+
+* 2016-05-23
+
+   Two new features have been enabled, including:
 
        1. Save model pcd file during the object tracking when user presses the key 's' or 'S'.
 
        2. Track segmented model by reading the local pcd file.
-
-* If you want more details, please take a look at [[New features]]
 
 ### Introduction
 
